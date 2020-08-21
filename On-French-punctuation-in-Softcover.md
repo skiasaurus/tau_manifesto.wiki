@@ -8,7 +8,7 @@ Softcover doesn't support the loading of arbitrary packages like `babel`,
 which means that we have to approximate its behavior manually.
 
 We do this as follows: in all
-of the above instances EXCEPT THE COLON, use `\,` to create a narrow
+of the above cases **except the colon**, use `\,` to create a narrow
 non-breaking space; colons instead take a full-width non-breaking space,
 created with `~`. Example (compile using XeLaTeX, not regular LaTeX):
 

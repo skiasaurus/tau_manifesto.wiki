@@ -18,7 +18,8 @@ created with `~`. Example (compile using XeLaTeX, not regular LaTeX):
 \newcommand{\ns}{ } % Makes a narrow non-breaking space (U+202F)
 
 \begin{document}
-Lorem\ns ; ipsum\ns ! dolor\ns ? sit~: «\ns amet\ns \footnote{This is a footnote.}\ns ».
+Lorem\ns ; ipsum\ns ! dolor\ns ? sit~:
+«\ns amet\ns \footnote{This is a footnote.}\ns ».
 \end{document}
 ````
 Note that `\ns` should be followed by a (regular) space, which is ignored by LaTeX as whitespace.

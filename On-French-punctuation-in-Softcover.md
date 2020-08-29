@@ -11,8 +11,8 @@ We do this as follows: in all
 of the above cases **except the colon**, use `\ns`, a specially-defined (in
 `latex_styles/custom.sty`) command, to create a narrow
 non-breaking space; colons instead take a full-width non-breaking space,
-created with `~`. Note that `\ns` should be followed by a (regular) space; this will be
-ignored by LaTeX as whitespace.
+created with `~`. Note that `\ns` should always be immediately followed by a
+(regular) space; this will be ignored by LaTeX as whitespace.
 
 Example (compile using XeLaTeX, not regular LaTeX):
 

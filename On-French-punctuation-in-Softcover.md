@@ -11,7 +11,10 @@ We do this as follows: in all
 of the above cases **except the colon**, use `\ns`, a specially-defined (in
 `latex_styles/custom.sty`) command, to create a narrow
 non-breaking space; colons instead take a full-width non-breaking space,
-created with `~`. Example (compile using XeLaTeX, not regular LaTeX):
+created with `~`. Note that `\ns` should be followed by a (regular) space; this will be
+ignored by LaTeX as whitespace.
+
+Example (compile using XeLaTeX, not regular LaTeX):
 
 ````
 \documentclass{article}
@@ -22,4 +25,3 @@ Lorem\ns ; ipsum\ns ! dolor\ns ? sit~:
 «\ns amet\ns \footnote{This is a footnote.}\ns ».
 \end{document}
 ````
-Note that `\ns` should be followed by a (regular) space, which is ignored by LaTeX as whitespace.
